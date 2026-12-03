@@ -4,3 +4,5 @@ node_modules/
 /playwright-report/
 /mobilewright-report/
 /.env
+
+.env.example
