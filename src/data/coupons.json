@@ -1,0 +1,6 @@
+{
+  "QA20": {
+    "discountPercent": 20,
+    "expectedTotal": 170.79
+  }
+}

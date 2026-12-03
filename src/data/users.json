@@ -1,0 +1,12 @@
+{
+  "valerie": {
+    "name": "Valerie",
+    "email": "valerie@gmail.com",
+    "phone": "6037783452",
+    "country": "Canada",
+    "gender": "Female",
+    "interest": "Fashion",
+    "address": "3647 West Road",
+    "city": "Penticton"
+  }
+}
